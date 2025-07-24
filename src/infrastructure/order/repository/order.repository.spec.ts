@@ -1,16 +1,16 @@
 import { Sequelize } from 'sequelize-typescript';
-import Address from '../../domain/customer/value-object/address';
-import Customer from '../../domain/customer/entity/customer';
-import Order from '../../domain/checkout/entity/order';
-import Product from '../../domain/product/entity/product';
-import CustomerModel from '../db/sequelize/model/customer.model';
-import OrderItemModel from '../db/sequelize/model/order-item.model';
-import OrderModel from '../db/sequelize/model/order.model';
-import ProductModel from '../db/sequelize/model/product.model';
-import CustomerRepository from './customer.repository';
+import Address from '../../../domain/customer/value-object/address';
+import Customer from '../../../domain/customer/entity/customer';
+import Order from '../../../domain/checkout/entity/order';
+import Product from '../../../domain/product/entity/product';
+import CustomerModel from '../../customer/repository/sequelize/customer.model';
+import OrderItemModel from './sequelize/order-item.model';
+import OrderModel from './sequelize/order.model';
+import ProductModel from '../../product/repository/sequelize/product.model';
+import ProductRepository from '../../product/repository/product.repository';
+import OrderItem from '../../../domain/checkout/entity/order_item';
+import CustomerRepository from '../../customer/repository/customer.repository';
 import OrderRepository from './order.repository';
-import ProductRepository from './product.repository';
-import OrderItem from '../../domain/checkout/entity/order_item';
 
 describe('Order repository test', () => {
 
